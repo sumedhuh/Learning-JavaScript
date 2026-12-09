@@ -60,9 +60,10 @@ let a = 6;
  let b = 5;
 
   let cond1 = a > b; // true
-  let cond2 = a < b; // false
+  let cond2 = a === 5; // false
 /*  cond1 cond2 result
- logical AND (&&) true true true
- logical or (||) true false true
+ logical AND (&&) true true true if we want to check if both conditions are true
+
+ logical or (||) true false true if we want to check if at least one condition is true
  logical not (!) false true  */
  
