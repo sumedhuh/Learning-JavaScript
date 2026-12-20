@@ -70,19 +70,83 @@ let a = 6;
 //conditional statements  to implement some condition in the code
 //If statements: if, else if, else
 // let age = 18;
-let mode = "dark";
-let colour;
-if(mode === "dark") {
-  colour = "black";
-}
-if (mode === "light") {
-  colour = "white";
-}
-console.log("The colour is:", colour);  
+// let mode = "dark";
+// let colour;
+// if(mode === "dark") {
+//   colour = "black";
+// }
+// if (mode === "light") {
+//   colour = "white";
+// }
+// console.log("The colour is:", colour);  
+ 
+//   let color;
+// if (mode === "dark") {
+//   color = "black";
+// } else if (mode === "light") {
+//   color = "white";
+// }
+// console.log("The colour is:", color);  
+ 
+// let age = 25 
 // if (age >= 18) {
 //   console.log("You can vote.");
+// } else {
+//   console.log("You cannot vote.");
 // }
-// if(age < 18) {
-//   console.log("you cannot vote.");  
+// else always comes at the end of the if else statement
+
+//odd or even number
+//  let number = 7;
+// if (number % 2 === 0) {
+//   console.log(number + " is an even number.");
+// } else {
+//   console.log(number + " is an odd number.");
+// } 
+
+// else if statement says if the first condition is false then check the second condition and if that is also false then check the third condition and so on. If all conditions are false then execute the else block.
+// let mode = "indigo";
+// let color;
+
+// if (mode === "dark") {
+//   color = "black";
+// } else if (mode === "blue") {
+//   color = "blue";
+// } else if (mode === "pink") {
+//   color = "pink";
+// }else{
+//   color = "white";
 // }
+// console.log("The colour is:", color);
+// Ternary Operator: condition ? expression1 : expression2 works like if else statement but in a single line with condition ? expression1 : expression2
+// let age = 20;
+//  let result = (age >= 18) ? "You can vote." : "You cannot vote.";
+// console.log(result);
+//simple if else statement
+//MDn documentation switch statement: switch(expression) { case value1: // code to be executed if expression === value1 break; case value2: // code to be executed if expression === value2 break; default: // code to be executed if expression doesn't match any case }
+//alert("Hello, kese ho!");// alert is a function that displays a message in a dialog box
+//let name = prompt("Enter your name:"); // prompt is a function that displays a dialog box that prompts the user for input
+//console.log("Hello, " + name + "!"); // console.log is a function that prints a message to the console
+//let number = prompt("Enter a number:"); 
+// check if the number is multiple of 5
+//if (number % 5 === 0) {
+ // console.log(number + " is a multiple of 5.");
+//} else {
+  //console.log(number + " is not a multiple of 5.");
+//}
+//practice qs2 - javascript program that takes a score as input and prints the corresponding grade based on the following criteria:
+let score = prompt("Enter your score:");
+if (score >= 90 && score <= 100) {
+  console.log("Grade: A congartulations!");
+} else if (score >= 70 && score < 89) {
+  console.log("Grade: B");
+} else if (score >= 60 && score < 69) {
+  console.log("Grade: C");
+} else if (score >= 50 && score < 59) { 
+  console.log("Grade: D");
+} else if (score >= 0 && score < 49) {
+  console.log("Grade: F");
+} else if (score < 0 || score > 100) {
+  console.log("Invalid score. Please enter a score between 0 and 100.");
+}
 
