@@ -1,6 +1,6 @@
 // This is a code that prints "Hello, World!" to the console
 /*this fhkgjkgkg*/
-console.log("Hello, World!");
+console.log("Helwwlo, World!");
 //This is a comment 
 /* opreators in javascript
 1. Arithmetic Operators: +, -, *, /, %, ++, --
@@ -67,3 +67,22 @@ let a = 6;
  logical or (||) true false true if we want to check if at least one condition is true
  logical not (!) false true  */
  
+//conditional statements  to implement some condition in the code
+//If statements: if, else if, else
+// let age = 18;
+let mode = "dark";
+let colour;
+if(mode === "dark") {
+  colour = "black";
+}
+if (mode === "light") {
+  colour = "white";
+}
+console.log("The colour is:", colour);  
+// if (age >= 18) {
+//   console.log("You can vote.");
+// }
+// if(age < 18) {
+//   console.log("you cannot vote.");  
+// }
+
